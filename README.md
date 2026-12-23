@@ -1,4 +1,4 @@
-# Hi, I'm Marq Lott 👋
+# Hi there 👋
 
 UC Davis CS '26 · Navy vet · Former Enterprise Sales
 
