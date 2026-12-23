@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi there 👋🏼
 
 UC Davis CS '26 · Navy vet · Former Enterprise Sales
 
