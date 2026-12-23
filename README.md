@@ -93,8 +93,16 @@ I started at community college and transferred to UC Davis for CS. There I was a
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/white"><img src="https://cdn.simpleicons.org/modelcontextprotocol/black" alt="MCP" title="MCP" width="26" height="26"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/white"><img src="https://cdn.simpleicons.org/ollama/black" alt="Ollama" title="Ollama" width="26" height="26"/></picture>
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/claude-color.svg" alt="Claude" title="Claude" width="26" height="26"/>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/gemini-color.svg" alt="Gemini" title="Gemini" width="26" height="26"/>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/meta-color.svg" alt="Llama" title="Llama" width="26" height="26"/>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/gemma-color.svg" alt="Gemma" title="Gemma" width="26" height="26"/>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/qwen-color.svg" alt="Qwen" title="Qwen" width="26" height="26"/>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/deepseek-color.svg" alt="DeepSeek" title="DeepSeek" width="26" height="26"/>
 </td></tr>
-<tr><td><b>Models</b></td><td>Claude, Gemini, Llama, Gemma, Qwen, DeepSeek</td></tr>
-<tr><td><b>Coding agents</b></td><td>Claude Code, OpenCode, Antigravity</td></tr>
+<tr><td><b>Coding agents</b></td><td>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/claudecode-color.svg" alt="Claude Code" title="Claude Code" width="26" height="26"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencode/white"><img src="https://cdn.simpleicons.org/opencode/black" alt="OpenCode" title="OpenCode" width="26" height="26"/></picture>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/antigravity-color.svg" alt="Antigravity" title="Antigravity" width="26" height="26"/>
+</td></tr>
 <tr><td><b>Learning</b></td><td>Kubernetes, observability, LLM evals</td></tr>
 </table>
