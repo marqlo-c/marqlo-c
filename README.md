@@ -1,15 +1,12 @@
 # Hi, I'm Marq Lott 👋
 
-**Software Engineer** · UC Davis CS '26 · US Navy CTN vet · Former enterprise telecom sales  
-Open to **new grad SWE roles** (full-stack & AI systems) — Sacramento / Bay Area / Remote
+UC Davis CS '26 · Navy vet · Former Enterprise Sales
 
 🌐 **[marqlott.dev](https://marqlott.dev)** · 💼 **[LinkedIn](https://www.linkedin.com/in/marq-lott)** · 📧 **[marq@marqlott.dev](mailto:marq@marqlott.dev)**
 
 ---
 
-Sales taught me that users care about clarity and ease of use above bells and whistles. The Navy taught me to debug systems from first principles. My philosophy: *good software should work for every case, not just the happy path.*
-
-Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer** while shipping full-stack products and AI tooling.
+I get an idea, get a little obsessed, and build it. This is where they end up.
 
 ---
 
