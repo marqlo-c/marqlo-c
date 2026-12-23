@@ -107,5 +107,5 @@ I started at community college and transferred to UC Davis for CS. There I was a
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencode/white"><img src="https://cdn.simpleicons.org/opencode/black" alt="OpenCode" title="OpenCode" width="26" height="26"/></picture>
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/antigravity-color.svg" alt="Antigravity" title="Antigravity" width="26" height="26"/>
 </td></tr>
-<tr><td><b>Currently learning</b></td><td>Cloud infrastructure, observability, LLM evals, safe agent interfaces</td></tr>
+<tr><td><b>Currently learning</b></td><td>Cloud infrastructure (Kubernetes, Terraform), observability, LLM evals, safe agent interfaces</td></tr>
 </table>
