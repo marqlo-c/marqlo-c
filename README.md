@@ -90,6 +90,7 @@ I started at community college and transferred to UC Davis for CS. There I was a
 <tr><td><b>AI</b></td><td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="26" height="26"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="26" height="26"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" alt="Google Colab" title="Google Colab" width="26" height="26"/>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langchain/white"><img src="https://cdn.simpleicons.org/langchain/black" alt="LangChain" title="LangChain" width="26" height="26"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/white"><img src="https://cdn.simpleicons.org/modelcontextprotocol/black" alt="MCP" title="MCP" width="26" height="26"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/white"><img src="https://cdn.simpleicons.org/ollama/black" alt="Ollama" title="Ollama" width="26" height="26"/></picture>
