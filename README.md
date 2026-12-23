@@ -78,6 +78,7 @@ I started at community college and transferred to UC Davis for CS. There I was a
 </td></tr>
 <tr><td><b>Cloud & testing</b></td><td>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png/dark/aws-color.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/aws-color.svg" alt="AWS" title="AWS" width="26" height="26"/></picture>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="26" height="26"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="26" height="26"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="26" height="26"/>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/white"><img src="https://cdn.simpleicons.org/vercel/black" alt="Vercel" title="Vercel" width="26" height="26"/></picture>
