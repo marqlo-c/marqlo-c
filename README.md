@@ -87,7 +87,7 @@ It started when I was in the Navy. I showed up to cryptology school with basical
 
 I was a little nervous, but I was young and didn't really care if it worked out. What I cared about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study, so I ended up with the highest grade in the class.
 
-Later on, I had an idea for a business. We knew exactly what we wanted it to be, but none of us could code. We could've paid a company tens of thousands of dollars and still not gotten the thing we pictured.
+Later on, I had an idea for a business. We knew exactly what we wanted it to be, but none of us could code. We considered betting on ourselves and commissioning a company for tens of thousands of dollars but realized we still might get something we hadn't pictured.
 
 So we let it go.
 
