@@ -81,7 +81,7 @@ Two agents I built, playing each other. Click the board to take one on, or [see 
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/coding-dark.svg"><img src="media/ui/coding-light.svg" alt="How I got into coding" width="430"/></picture></h3>
 
-It started when I was in the Navy. I showed up to cryptology school with basically no computer experience. On the first day we all had to stand up and say how much we had. Some people had been coding since they were teenagers. One guy said he was a hacker. I'm sitting there thinking wowww, and then it's my turn.
+It started when I was in the Navy. I showed up to cryptology school with basically zero technical computer experience and on the first day we all asked to stand up and explain our background. Some people revealed they had been coding since they were teenagers. Another guy said he was a hacker. And I'm sitting there thinking wowww, but then it's my turn.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/quote-dark.svg"><img src="media/ui/quote-light.svg" alt="I'm Seaman Lott, and I can log in to Facebook and YouTube." width="560"/></picture>
 
