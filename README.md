@@ -97,7 +97,7 @@ So I went back to school for computer science, and I was terrified. I hadn't don
 
 Years later, sometimes I still feel like that guy who can just log in to Facebook and YouTube.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/build-dark.svg"><img src="media/ui/build-light.svg" alt="But now when I have an idea, I can build it." width="560"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/build-dark.svg"><img src="media/ui/build-light.svg" alt="But now when I have an idea, I can build it!" width="560"/></picture>
 
 <br/>
 
