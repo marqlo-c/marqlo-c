@@ -1,56 +1,86 @@
-# Hi there 👋🏼
+<a href="https://nbody.marqlott.dev"><img src="media/hi-there.webp" alt="Hi there, spelled out by the stars of two colliding galaxies" width="100%"/></a>
 
-UC Davis CS '26 · Navy vet · Former Enterprise Sales
+<p align="center">
+👋🏼 UC Davis CS '26 · Navy vet · Former Enterprise Sales<br/>
+<b><a href="https://marqlott.dev">marqlott.dev</a></b> · <b><a href="https://www.linkedin.com/in/marq-lott">LinkedIn</a></b> · <b><a href="mailto:marq@marqlott.dev">marq@marqlott.dev</a></b>
+</p>
 
-🌐 **[marqlott.dev](https://marqlott.dev)** · 💼 **[LinkedIn](https://www.linkedin.com/in/marq-lott)** · 📧 **[marq@marqlott.dev](mailto:marq@marqlott.dev)**
-
----
-
-I get an idea, get a little obsessed, and build it. This is where they end up.
-
----
+I get an idea, get a little obsessed, and build it. This is where they end up. The galaxies up top come from [a gravity simulator](https://nbody.marqlott.dev) I made, and you can throw your own stars into it.
 
 ## Some things I've made
 
-**[Mail Pilot](https://mailpilot.marqlott.dev)** ([code](https://github.com/Marqlo-C/mailpilot))<br>
-Pulls job alerts out of Gmail and scores them, helps tailor a résumé to each one, and bulk-unsubscribes from the rest. Runs on a local model, or a cloud one if you'd rather. *Next.js, TypeScript, PostgreSQL, Ollama*
-
-**[SafeHaven](https://safehavenone.onrender.com)** ([code](https://github.com/Marqlo-C/safehaven-crisis-support-app))<br>
-A safety app for domestic violence survivors, hidden inside a working calculator, news or weather app. Started at a hackathon, then took another month to get working properly. *Next.js, Node.js, MongoDB*
-
-**[Trashform](https://trashform.marqlott.dev)** ([code](https://github.com/Marqlo-C/trashform-ai))<br>
-Point a camera at trash and it tells you which bin it goes in, or says it isn't sure. We built the first version at CalHacks, and I later rebuilt it so the model runs in the browser. *TensorFlow.js, React, Python*
-
-**EcoCAR / MioCar** (private)<br>
-Backend work for a UC Davis team supporting an electric car share: tracking for 50+ cars, a sign-up fix, and an assistant that answers questions about bookings. *FastAPI, Next.js, PostgreSQL*
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mailpilot.marqlott.dev"><img src="media/projects/mailpilot.webp" alt="Job matches in Mail Pilot, each with a score" width="100%"/></a><br/>
+<b><a href="https://mailpilot.marqlott.dev">Mail Pilot</a></b> · <a href="https://github.com/Marqlo-C/mailpilot">code</a><br/>
+Finds the job alerts buried in your Gmail, scores them against your experience, and helps tailor a résumé to each one.
+</td>
+<td width="50%" valign="top">
+<a href="https://safehavenone.onrender.com"><img src="media/projects/safehaven.webp" alt="A calculator app next to the safety app hidden inside it" width="100%"/></a><br/>
+<b><a href="https://safehavenone.onrender.com">SafeHaven</a></b> · <a href="https://github.com/Marqlo-C/safehaven-crisis-support-app">code</a><br/>
+Looks like a calculator. Behind it is a safety app for people dealing with domestic violence. Started at a hackathon.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://trashform.marqlott.dev"><img src="media/projects/trashform.webp" alt="Trashform looking at a plastic jug through a camera" width="100%"/></a><br/>
+<b><a href="https://trashform.marqlott.dev">Trashform</a></b> · <a href="https://github.com/Marqlo-C/trashform-ai">code</a><br/>
+Point your camera at trash and it tells you which bin it goes in. If it isn't sure, it says so. Started with a team at CalHacks.
+</td>
+<td width="50%" valign="top">
+<a href="https://embergency.marqlott.dev/"><img src="media/projects/embergency.webp" alt="An escape route drawn on a map around a wildfire" width="100%"/></a><br/>
+<b><a href="https://embergency.marqlott.dev/">Embergency</a></b> · <a href="https://github.com/Marqlo-C/embergency-wildfire-response-app">code</a><br/>
+Wildfire warnings for any US address, with a way out that avoids the fire and closed roads. Started at HackDavis.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Marqlo-C/ms-pacman-agent"><img src="media/projects/mspacman.webp" alt="The agent playing Ms. Pac-Man" width="100%"/></a><br/>
+<b><a href="https://github.com/Marqlo-C/ms-pacman-agent">Ms. Pac-Man</a></b><br/>
+An agent that learned to play from nothing but the pixels on the screen.
+</td>
+<td width="50%" valign="top">
+<a href="https://toesdown.marqlott.dev/"><img src="media/projects/toesdown.webp" alt="The countdown before a round of Toes Down" width="100%"/></a><br/>
+<b><a href="https://toesdown.marqlott.dev/">Toes Down</a></b> · <a href="https://github.com/Marqlo-C/toes-down-game">code</a><br/>
+Hold your phone to your forehead and guess the word. A party game I made with a team from the Google Developer Student Club.
+</td>
+</tr>
+</table>
 
 <details>
 <summary><strong>A few more</strong></summary>
 
-- **[Toes Down](https://toesdown.marqlott.dev/)** ([code](https://github.com/Marqlo-C/toes-down-game)): a party game like Heads Up, made with a team from the Google Developer Student Club. You can make your own decks. *Next.js, TypeScript*
-- **[Grocer's Gauntlet](https://generss.itch.io/grocers-gauntlet)** ([code](https://github.com/Marqlo-C/grocers-gauntlet-rougelite-game)): a grocery store roguelite with haggling and random aisles. I built the inventory menu. *Godot*
-- **[Embergency](https://embergency.marqlott.dev/)** ([code](https://github.com/Marqlo-C/embergency-wildfire-response-app)): wildfire warnings for any US address, with escape routes around the fire and closed roads. Started at HackDavis. *React, TypeScript*
-- **[Connect 4](https://connect4.marqlott.dev)** ([code](https://github.com/Marqlo-C/connect-4-player-agent)): play against minimax and Monte Carlo bots, or watch them play each other. *Python*
-- **[Ms. Pac-Man](https://github.com/Marqlo-C/ms-pacman-agent)**: a reinforcement learning agent that learned the game from raw pixels. *Python, PyTorch*
-- **[N-Body Lab](https://nbody.marqlott.dev)** ([code](https://github.com/Marqlo-C/nbody-lab)): a gravity simulator in the browser, with solar systems and galaxy collisions.
-- **[Evolving Cooperation](https://cooperation.marqlott.dev)** ([code](https://github.com/Marqlo-C/evolving-cooperation-model)): 2,000 agents play the prisoner's dilemma with their neighbors, and the strategies that work spread. *Java, JavaScript*
-- **[Mate Choice Model](https://github.com/Marqlo-C/mate-choice-model)**: a simulation of why couples tend to match in attractiveness. *Java*
-- **[Secret Message Encoder](https://github.com/Marqlo-C/secret-message-encoder)**: hides a message in the gaps between network packets. *Python*
+- **[Grocer's Gauntlet](https://generss.itch.io/grocers-gauntlet)** ([code](https://github.com/Marqlo-C/grocers-gauntlet-rougelite-game)): a grocery store roguelite with haggling and random aisles. I built the inventory menu.
+- **[Evolving Cooperation](https://cooperation.marqlott.dev)** ([code](https://github.com/Marqlo-C/evolving-cooperation-model)): 2,000 agents play the prisoner's dilemma with their neighbors, and the strategies that work spread.
+- **[Mate Choice Model](https://github.com/Marqlo-C/mate-choice-model)**: a simulation of why couples tend to match in attractiveness.
+- **[Secret Message Encoder](https://github.com/Marqlo-C/secret-message-encoder)**: hides a message in the gaps between network packets.
+- **[N-Body Lab](https://nbody.marqlott.dev)** ([code](https://github.com/Marqlo-C/nbody-lab)): the simulator behind the banner.
 
 </details>
 
----
+## Your move
 
-## A bit of background
+This board is live, and everyone who visits is on the same team. The other side is a bot I wrote that looks five moves ahead ([code](https://github.com/Marqlo-C/connect-4-player-agent)).
 
-- **Now:** reviewing AI-written code for DataAnnotation and the Handshake AI Fellowship.
-- **2025 to 2026:** backend on the EcoCAR mobility team at UC Davis.
-- **2016 to 2021:** enterprise fiber and network sales at Spectrum and Cogent.
-- **2013 to 2017:** network defense in the Navy Reserve.
+<!-- connect4:start -->
+<p align="center"><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%201&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/1-000000.svg" alt="Column 1" width="44"/></a><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%202&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/2-000000.svg" alt="Column 2" width="44"/></a><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%203&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/3-000000.svg" alt="Column 3" width="44"/></a><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%204&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/4-000000.svg" alt="Column 4" width="44"/></a><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%205&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/5-000000.svg" alt="Column 5" width="44"/></a><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%206&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/6-000000.svg" alt="Column 6" width="44"/></a><a href="https://github.com/marqlo-c/marqlo-c/issues/new?title=connect4%3A%20column%207&body=Just%20hit%20Create.%20The%20board%20updates%20in%20about%20a%20minute."><img src="connect4/board/7-000000.svg" alt="Column 7" width="44"/></a></p>
+<p align="center">You're red. Click a column to drop a piece.<br/><sub>People 0 · Bot 0 · Draws 0</sub></p>
+<!-- connect4:end -->
 
-I started at community college and transferred to UC Davis for CS. There I was an advisor for a summer program for first-gen engineering students, and a member of NSBE, SAA and the Google Developer Student Club.
+## How I got here
 
----
+First day of Navy tech school, the instructor makes everybody stand up and say how much experience they have with computers. Some of these people had been coding since they were teenagers. One guy called himself a hacker. Then it gets to me.
+
+"I'm Seaman Lott, and I can log in to Facebook and YouTube."
+
+I was a little scared, but I was young enough not to care. I slept more than anybody in that class, and it worked out anyway.
+
+Over ten years later I went back to school for computer science, and that time I was terrified. I hadn't touched calculus since I was a kid. I couldn't even type, so I spent two months teaching myself, because I was about to do it for a living at 10 words a minute. Then I got to Davis and I'm sitting next to 22-year-olds who'd been coding since they were 10, and all I had was "I kinda like computers."
+
+But I'd sold to enough businesses to see what bad software does to people's day. And I'd already watched one idea of my own go nowhere because none of us knew how to build it. I didn't want that to happen again.
+
+Some days I still feel like the Facebook and YouTube guy. I just know how to build things now.
 
 ## What I work with
 
