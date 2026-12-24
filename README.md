@@ -87,7 +87,7 @@ It started when I was in the Navy and showed up to cryptology school with basica
 
 I was a little embarrassed and of course nervous, but I was young and didn't really care if it worked out. What I cared more about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study. Guess who ended up with the highest grade in the class.
 
-Later on, I had an idea for a business. My partner and I knew exactly what we wanted it to be, but neither of us were coders. We could've commissioned a software company for tens of thousands of dollars but we swiftly realized we still might not get the app we pictured.
+Later on, I had an idea for a business. My partner and I knew exactly what we wanted it to be, but neither of us were coders. We thought about commissioning a software company for tens of thousands of dollars but we swiftly realized we might not get the app that we pictured.
 
 So we let it go.
 
