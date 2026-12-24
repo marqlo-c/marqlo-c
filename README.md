@@ -10,7 +10,7 @@
 <a href="https://marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/site-dark.svg"><img src="media/ui/site-light.svg" alt="marqlott.dev" width="122"/></picture></a>
 </p>
 
-I get an idea, get a little obsessed, and build it. This is where they end up. The flock up top lives on [my site](https://marqlott.dev) too.
+This is where my ideas end up. The flock up top lives on [my site](https://marqlott.dev) too.
 
 <br/>
 
