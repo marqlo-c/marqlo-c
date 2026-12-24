@@ -1,47 +1,54 @@
 <a href="https://marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/hi-there-dark.svg"><img src="media/hi-there-light.svg" alt="Hi there, spelled out by a flock of birds" width="100%"/></picture></a>
 
 <p align="center">
-👋🏼 UC Davis CS '26 · Navy vet · Former Enterprise Sales<br/>
-<b><a href="https://marqlott.dev">marqlott.dev</a></b> · <b><a href="https://www.linkedin.com/in/marq-lott">LinkedIn</a></b> · <b><a href="mailto:marq@marqlott.dev">marq@marqlott.dev</a></b>
+👋🏼 UC Davis CS '26 · Navy vet · Former Enterprise Sales
+</p>
+
+<p align="center">
+<a href="mailto:marq@marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/email-dark.svg"><img src="media/ui/email-light.svg" alt="Email me" width="104"/></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/marq-lott"><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/linkedin-dark.svg"><img src="media/ui/linkedin-light.svg" alt="LinkedIn" width="98"/></picture></a>&nbsp;
+<a href="https://marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/site-dark.svg"><img src="media/ui/site-light.svg" alt="marqlott.dev" width="122"/></picture></a>
 </p>
 
 I get an idea, get a little obsessed, and build it. This is where they end up. The flock up top lives on [my site](https://marqlott.dev) too.
 
-## Some things I've made
+<br/>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/projects-dark.svg"><img src="media/ui/projects-light.svg" alt="Some things I've made" width="430"/></picture></h3>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://mailpilot.marqlott.dev"><img src="media/projects/mailpilot.webp" alt="Job matches in Mail Pilot, each with a score" width="100%"/></a><br/>
+<a href="https://mailpilot.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/mailpilot-dark.webp"><img src="media/projects/mailpilot-light.webp" alt="Job matches in Mail Pilot, each with a score" width="100%"/></picture></a><br/>
 <b><a href="https://mailpilot.marqlott.dev">Mail Pilot</a></b> · <a href="https://github.com/Marqlo-C/mailpilot">code</a><br/>
 Finds the job alerts buried in your Gmail, scores them against your experience, and helps tailor a résumé to each one.
 </td>
 <td width="50%" valign="top">
-<a href="https://safehavenone.onrender.com"><img src="media/projects/safehaven.webp" alt="A calculator app next to the safety app hidden inside it" width="100%"/></a><br/>
+<a href="https://safehavenone.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/safehaven-dark.webp"><img src="media/projects/safehaven-light.webp" alt="A calculator app next to the safety app hidden inside it" width="100%"/></picture></a><br/>
 <b><a href="https://safehavenone.onrender.com">SafeHaven</a></b> · <a href="https://github.com/Marqlo-C/safehaven-crisis-support-app">code</a><br/>
 Looks like a calculator. Behind it is a safety app for people dealing with domestic violence. Started at a hackathon.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://trashform.marqlott.dev"><img src="media/projects/trashform.webp" alt="Trashform looking at a plastic jug through a camera" width="100%"/></a><br/>
+<a href="https://trashform.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/trashform-dark.webp"><img src="media/projects/trashform-light.webp" alt="Trashform looking at a plastic jug through a camera" width="100%"/></picture></a><br/>
 <b><a href="https://trashform.marqlott.dev">Trashform</a></b> · <a href="https://github.com/Marqlo-C/trashform-ai">code</a><br/>
 Point your camera at trash and it tells you which bin it goes in. If it isn't sure, it says so. Started with a team at CalHacks.
 </td>
 <td width="50%" valign="top">
-<a href="https://embergency.marqlott.dev/"><img src="media/projects/embergency.webp" alt="An escape route drawn on a map around a wildfire" width="100%"/></a><br/>
+<a href="https://embergency.marqlott.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/embergency-dark.webp"><img src="media/projects/embergency-light.webp" alt="An escape route drawn on a map around a wildfire" width="100%"/></picture></a><br/>
 <b><a href="https://embergency.marqlott.dev/">Embergency</a></b> · <a href="https://github.com/Marqlo-C/embergency-wildfire-response-app">code</a><br/>
 Wildfire warnings for any US address, with a way out that avoids the fire and closed roads. Started at HackDavis.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Marqlo-C/ms-pacman-agent"><img src="media/projects/mspacman.webp" alt="The agent playing Ms. Pac-Man" width="100%"/></a><br/>
+<a href="https://github.com/Marqlo-C/ms-pacman-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/mspacman-dark.webp"><img src="media/projects/mspacman-light.webp" alt="The agent playing Ms. Pac-Man" width="100%"/></picture></a><br/>
 <b><a href="https://github.com/Marqlo-C/ms-pacman-agent">Ms. Pac-Man</a></b><br/>
 An agent that learned to play from nothing but the pixels on the screen.
 </td>
 <td width="50%" valign="top">
-<a href="https://toesdown.marqlott.dev/"><img src="media/projects/toesdown.webp" alt="The countdown before a round of Toes Down" width="100%"/></a><br/>
+<a href="https://toesdown.marqlott.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/toesdown-dark.webp"><img src="media/projects/toesdown-light.webp" alt="The countdown before a round of Toes Down" width="100%"/></picture></a><br/>
 <b><a href="https://toesdown.marqlott.dev/">Toes Down</a></b> · <a href="https://github.com/Marqlo-C/toes-down-game">code</a><br/>
 Hold your phone to your forehead and guess the word. A party game I made with a team from the Google Developer Student Club.
 </td>
@@ -59,17 +66,21 @@ Hold your phone to your forehead and guess the word. A party game I made with a 
 
 </details>
 
-## Your move
+<br/>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/connect4-dark.svg"><img src="media/ui/connect4-light.svg" alt="Your move" width="240"/></picture></h3>
 
 <a href="https://connect4.marqlott.dev"><img src="media/connect4.svg" alt="Two Connect 4 bots I wrote playing each other. Click to play one yourself." width="100%"/></a>
 
 Two bots I wrote, playing each other. Click the board to take one on, or [see how they think](https://github.com/Marqlo-C/connect-4-player-agent).
 
-## How I got here
+<br/>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/about-dark.svg"><img src="media/ui/about-light.svg" alt="How I got here" width="310"/></picture></h3>
 
 I showed up to Navy cryptology school with basically no computer experience. On the first day we all had to stand up and say how much we had. Some people had been coding since they were teenagers. One guy said he was a hacker. I'm sitting there thinking wowww, and then it's my turn.
 
-"I'm Seaman Lott, and I can log in to Facebook and YouTube."
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/quote-dark.svg"><img src="media/ui/quote-light.svg" alt="I'm Seaman Lott, and I can log in to Facebook and YouTube." width="560"/></picture>
 
 I was a little nervous, but I was young and didn't really care if it worked out. What I cared about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study, so I ended up with the highest grade in the class.
 
@@ -83,7 +94,9 @@ So I went back to school for computer science, and I was terrified. I hadn't don
 
 Sometimes I still feel like that guy who can just log in to Facebook and YouTube. But now when I have an idea, I can build it.
 
-## What I work with
+<br/>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/stack-dark.svg"><img src="media/ui/stack-light.svg" alt="What I work with" width="350"/></picture></h3>
 
 <table>
 <tr><td><b>Languages</b></td><td>
