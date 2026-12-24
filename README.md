@@ -73,7 +73,7 @@ Hold your phone to your forehead and guess the word. A party game I made with a 
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/agent-dark.svg"><img src="media/ui/agent-light.svg" alt="Try beating my agent" width="420"/></picture></h3>
 
-<a href="https://connect4.marqlott.dev"><img src="media/connect4.svg" alt="Two Connect 4 agents I built playing each other. Click to play one yourself." width="100%"/></a>
+<a href="https://connect4.marqlott.dev"><img src="media/connect4-game.svg" alt="Two Connect 4 agents I built playing each other. Click to play one yourself." width="100%"/></a>
 
 Two agents I built, playing each other. Click the board to take one on, or [see how they think](https://github.com/Marqlo-C/connect-4-player-agent).
 
