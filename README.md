@@ -95,7 +95,7 @@ That one stuck with me for awhile. I'd always loved tech, but I couldn't make th
 
 So eventually I went back to school for computer science, and I was terrified. I hadn't done calculus in over ten years. I had to teach myself how to type. Then I got to Davis, and everybody around me was younger and had been coding since they were 12. It was that first day all over again, except this time I cared how it turned out.
 
-Now, years later, I sometimes still feel like that guy who can just log in to Facebook and YouTube.
+Years have passed and sometimes I still feel like that guy who can just log in to Facebook and YouTube.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/ending-dark.svg"><img src="media/ui/ending-light.svg" alt="But now when I have an idea, I can build it!" width="560"/></picture>
 
