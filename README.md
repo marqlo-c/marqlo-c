@@ -70,17 +70,21 @@ This board is live, and everyone who visits is on the same team. The other side 
 
 ## How I got here
 
-On the first day of Navy cryptology school, we each had to stand up and say how much we knew about computers. Some of these people had been coding since they were teenagers. One guy called himself a hacker. Then it got to me.
+I showed up to Navy cryptology school with basically no computer experience. On the first day we all had to stand up and say how much we had. Some people had been coding since they were teenagers. One guy said he was a hacker. I'm sitting there thinking wowww, and then it's my turn.
 
 "I'm Seaman Lott, and I can log in to Facebook and YouTube."
 
-I was a little scared, but I was young enough not to care. I slept more than anybody in that class, and it worked out anyway.
+I was a little nervous, but I was young and didn't really care if it worked out. What I cared about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study, so I ended up with the highest grade in the class.
 
-Over ten years later I went back to school for computer science, and that time I was terrified. I hadn't touched calculus since I was a kid. I couldn't even type, so I spent two months teaching myself, because I was about to do it for a living at 10 words a minute. Then I got to Davis and I'm sitting next to 22-year-olds who'd been coding since they were 10, and all I had was "I kinda like computers."
+Later on, I had an idea for a business. We knew exactly what we wanted it to be, but none of us could code. We could've paid a company tens of thousands of dollars and still not gotten the thing we pictured.
 
-But I'd sold to enough businesses to see what bad software does to people's day. And I'd already watched one idea of my own go nowhere because none of us knew how to build it. I didn't want that to happen again.
+So we let it go.
 
-Some days I still feel like the Facebook and YouTube guy. I just know how to build things now.
+That one stuck with me. I'd always loved tech, and I couldn't make the one thing I wanted to make.
+
+So I went back to school for computer science, and I was terrified. I hadn't done calculus in over ten years. I had to teach myself how to type. Then I got to Davis, and everybody around me was younger and had been coding since they were 10. It was that first day all over again, except this time I cared how it turned out.
+
+Sometimes I still feel like that guy who can just log in to Facebook and YouTube. But now when I have an idea, I can build it.
 
 ## What I work with
 
