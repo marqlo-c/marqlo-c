@@ -71,11 +71,11 @@ Hold your phone to your forehead and guess the word. A party game I made with a 
 
 <br/>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/connect4-dark.svg"><img src="media/ui/connect4-light.svg" alt="Your move" width="240"/></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/agent-dark.svg"><img src="media/ui/agent-light.svg" alt="Try beating my agent" width="420"/></picture></h3>
 
 <a href="https://connect4.marqlott.dev"><img src="media/connect4.svg" alt="Two Connect 4 bots I wrote playing each other. Click to play one yourself." width="100%"/></a>
 
-Two bots I wrote, playing each other. Click the board to take one on, or [see how they think](https://github.com/Marqlo-C/connect-4-player-agent).
+Two agents I built, playing each other. Click the board to take one on, or [see how they think](https://github.com/Marqlo-C/connect-4-player-agent).
 
 <br/>
 
