@@ -1,4 +1,4 @@
-<a href="https://marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/hi-there-dark.svg"><img src="media/hi-there-light.svg" alt="Hi there, spelled out by a flock of birds" width="100%"/></picture></a>
+<a href="https://marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/hello-dark.svg"><img src="media/hello-light.svg" alt="Hi there, spelled out by a flock of birds" width="100%"/></picture></a>
 
 <p align="center">
 👋🏼 UC Davis CS '26 · Navy vet · Former Enterprise Sales
