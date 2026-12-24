@@ -87,13 +87,13 @@ It started when I was in the Navy. I showed up to cryptology school with basical
 
 I was a little nervous, but I was young and didn't really care if it worked out. What I cared about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study, so I ended up with the highest grade in the class.
 
-Later on, I had an idea for a business. We knew exactly what we wanted it to be, but none of us could code. We considered betting on ourselves and commissioning a company for tens of thousands of dollars but realized we still might get something we hadn't pictured.
+Later on, I had an idea for a business. My partner and I knew exactly what we wanted it to be, but neither of us could code. We could've commissioned a software company for tens of thousands of dollars but we swiftly realized we still might not get the app we pictured.
 
 So we let it go.
 
-That one stuck with me. I'd always loved tech, and I couldn't make the one thing I wanted to make.
+That one stuck with me. I'd always loved tech, but I couldn't make the one thing I wanted to make.
 
-So I went back to school for computer science, and I was terrified. I hadn't done calculus in over ten years. I had to teach myself how to type. Then I got to Davis, and everybody around me was younger and had been coding since they were 10. It was that first day all over again, except this time I cared how it turned out.
+So I went back to school for computer science, and I was terrified. I hadn't done calculus in over ten years. I had to teach myself how to type. Then I got to Davis, and everybody around me was younger and had been coding since they were 12. It was that first day all over again, except this time I cared how it turned out.
 
 Sometimes I still feel like that guy who can just log in to Facebook and YouTube.
 
