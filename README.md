@@ -70,7 +70,7 @@ This board is live, and everyone who visits is on the same team. The other side 
 
 ## How I got here
 
-First day of Navy tech school, the instructor makes everybody stand up and say how much experience they have with computers. Some of these people had been coding since they were teenagers. One guy called himself a hacker. Then it gets to me.
+On the first day of Navy cryptology school, we each had to stand up and say how much we knew about computers. Some of these people had been coding since they were teenagers. One guy called himself a hacker. Then it got to me.
 
 "I'm Seaman Lott, and I can log in to Facebook and YouTube."
 
