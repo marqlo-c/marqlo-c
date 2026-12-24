@@ -85,7 +85,7 @@ It started when I was in the Navy and showed up to cryptology school with basica
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/quote-dark.svg"><img src="media/ui/quote-light.svg" alt="I'm Seaman Lott, and I can log in to Facebook and YouTube." width="560"/></picture>
 
-I was a little nervous and embarrassed for sure, but I was young and didn't really care if it worked out. What I cared more about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study. Guess who ended up with the highest grade in the class.
+I was a little nervous and embarrassed for sure, but I was young and didn't really care if things worked out. What I cared about was sleep and anybody who got under an 80 on a test had to stay a mandatory two extra hours to study. Guess who ended up with the highest grade in the class.
 
 Later on, I had an idea for a business. My partner and I knew exactly what we wanted it to be, but neither of us were coders. We thought about commissioning a software company for tens of thousands of dollars but we swiftly realized we might not get the app that we pictured.
 
