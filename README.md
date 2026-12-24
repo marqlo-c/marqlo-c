@@ -25,8 +25,8 @@ Finds the job alerts buried in your Gmail, scores them against your experience, 
 <br/>
 
 <p>
-<a href="https://safehavenone.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/safehaven-wide-dark.webp"><img src="media/projects/safehaven-wide-light.webp" alt="A hand holding a phone with SafeHaven open. Looks like any other app. Works like a lifeline." width="100%"/></picture></a><br/>
-<b><a href="https://safehavenone.onrender.com">SafeHaven</a></b> · <a href="https://github.com/Marqlo-C/safehaven-crisis-support-app">code</a><br/>
+<a href="https://safehaven.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/safehaven-wide-dark.webp"><img src="media/projects/safehaven-wide-light.webp" alt="A hand holding a phone with SafeHaven open. Looks like any other app. Works like a lifeline." width="100%"/></picture></a><br/>
+<b><a href="https://safehaven.marqlott.dev">SafeHaven</a></b> · <a href="https://github.com/Marqlo-C/safehaven-crisis-support-app">code</a><br/>
 Looks like a calculator. Behind it is a safety app for people dealing with domestic violence. Started at a hackathon.
 </p>
 
