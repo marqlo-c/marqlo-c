@@ -104,7 +104,7 @@ Since then, years have passed and sometimes I still feel like that guy who can j
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/stack-dark.svg"><img src="media/ui/stack-light.svg" alt="What I work with" width="350"/></picture></h3>
 
 <table>
-<tr><td><b>Languages</b></td><td>
+<tr><td width="180"><b>Languages</b></td><td width="720">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="26" height="26"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="26" height="26"/>
