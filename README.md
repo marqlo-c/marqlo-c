@@ -1,11 +1,11 @@
-<a href="https://nbody.marqlott.dev"><img src="media/hi-there.webp" alt="Hi there, spelled out by the stars of two colliding galaxies" width="100%"/></a>
+<a href="https://marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/hi-there-dark.svg"><img src="media/hi-there-light.svg" alt="Hi there, spelled out by a flock of birds" width="100%"/></picture></a>
 
 <p align="center">
 👋🏼 UC Davis CS '26 · Navy vet · Former Enterprise Sales<br/>
 <b><a href="https://marqlott.dev">marqlott.dev</a></b> · <b><a href="https://www.linkedin.com/in/marq-lott">LinkedIn</a></b> · <b><a href="mailto:marq@marqlott.dev">marq@marqlott.dev</a></b>
 </p>
 
-I get an idea, get a little obsessed, and build it. This is where they end up. The galaxies up top come from [a gravity simulator](https://nbody.marqlott.dev) I made, and you can throw your own stars into it.
+I get an idea, get a little obsessed, and build it. This is where they end up. The flock up top lives on [my site](https://marqlott.dev) too.
 
 ## Some things I've made
 
@@ -55,7 +55,7 @@ Hold your phone to your forehead and guess the word. A party game I made with a 
 - **[Evolving Cooperation](https://cooperation.marqlott.dev)** ([code](https://github.com/Marqlo-C/evolving-cooperation-model)): 2,000 agents play the prisoner's dilemma with their neighbors, and the strategies that work spread.
 - **[Mate Choice Model](https://github.com/Marqlo-C/mate-choice-model)**: a simulation of why couples tend to match in attractiveness.
 - **[Secret Message Encoder](https://github.com/Marqlo-C/secret-message-encoder)**: hides a message in the gaps between network packets.
-- **[N-Body Lab](https://nbody.marqlott.dev)** ([code](https://github.com/Marqlo-C/nbody-lab)): the simulator behind the banner.
+- **[N-Body Lab](https://nbody.marqlott.dev)** ([code](https://github.com/Marqlo-C/nbody-lab)): a gravity simulator in the browser, with solar systems and galaxy collisions.
 
 </details>
 
