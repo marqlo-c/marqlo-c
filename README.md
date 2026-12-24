@@ -85,13 +85,13 @@ It started when I was in the Navy and showed up to cryptology school with basica
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/quote-dark.svg"><img src="media/ui/quote-light.svg" alt="I'm Seaman Lott, and I can log in to Facebook and YouTube." width="560"/></picture>
 
-I was a little embarrassed and of course nervous, but I was young and didn't really care if it worked out. What I cared more about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study. Guess who ended up with the highest grade in the class.
+I was a little nervous and embarrassed for sure, but I was young and didn't really care if it worked out. What I cared more about was sleep. Anybody who got under an 80 on a test had to stay two extra hours to study. Guess who ended up with the highest grade in the class.
 
 Later on, I had an idea for a business. My partner and I knew exactly what we wanted it to be, but neither of us were coders. We thought about commissioning a software company for tens of thousands of dollars but we swiftly realized we might not get the app that we pictured.
 
 So we let it go.
 
-That one stuck with me for awhile. I'd always loved tech, but I couldn't make the one thing I wanted to make.
+That one stuck with me for awhile. I'd always loved tech, but I didn't have the skills to make the one thing I wanted to make.
 
 So eventually I went back to school for computer science, and I was terrified. I hadn't done calculus in over ten years. I had to teach myself how to type. Then I got to Davis, and everybody around me was younger and had been coding since they were 12. It was that first day all over again, except this time I cared how it turned out.
 
