@@ -16,53 +16,63 @@ I get an idea, get a little obsessed, and build it. This is where they end up. T
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="media/ui/projects-dark.svg"><img src="media/ui/projects-light.svg" alt="Some things I've made" width="430"/></picture></h3>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://mailpilot.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/mailpilot-dark.webp"><img src="media/projects/mailpilot-light.webp" alt="Job matches in Mail Pilot, each with a score" width="100%"/></picture></a><br/>
+<p>
+<a href="https://mailpilot.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/mailpilot-wide-dark.webp"><img src="media/projects/mailpilot-wide-light.webp" alt="Job matches in Mail Pilot, each with a score" width="100%"/></picture></a><br/>
 <b><a href="https://mailpilot.marqlott.dev">Mail Pilot</a></b> · <a href="https://github.com/Marqlo-C/mailpilot">code</a><br/>
 Finds the job alerts buried in your Gmail, scores them against your experience, and helps tailor a résumé to each one.
-</td>
-<td width="50%" valign="top">
-<a href="https://safehavenone.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/safehaven-dark.webp"><img src="media/projects/safehaven-light.webp" alt="A calculator app next to the safety app hidden inside it" width="100%"/></picture></a><br/>
+</p>
+
+<br/>
+
+<p>
+<a href="https://safehavenone.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/safehaven-wide-dark.webp"><img src="media/projects/safehaven-wide-light.webp" alt="A hand holding a phone with SafeHaven open. Looks like any other app. Works like a lifeline." width="100%"/></picture></a><br/>
 <b><a href="https://safehavenone.onrender.com">SafeHaven</a></b> · <a href="https://github.com/Marqlo-C/safehaven-crisis-support-app">code</a><br/>
 Looks like a calculator. Behind it is a safety app for people dealing with domestic violence. Started at a hackathon.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://trashform.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/trashform-dark.webp"><img src="media/projects/trashform-light.webp" alt="Trashform looking at a plastic jug through a camera" width="100%"/></picture></a><br/>
+</p>
+
+<br/>
+
+<p>
+<a href="https://trashform.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/trashform-wide-dark.webp"><img src="media/projects/trashform-wide-light.webp" alt="Trashform calling a milk jug plastic through a live camera" width="100%"/></picture></a><br/>
 <b><a href="https://trashform.marqlott.dev">Trashform</a></b> · <a href="https://github.com/Marqlo-C/trashform-ai">code</a><br/>
 Point your camera at trash and it tells you which bin it goes in. If it isn't sure, it says so. Started with a team at CalHacks.
-</td>
+</p>
+
+<details>
+<summary><strong>A few more</strong></summary>
+<br/>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://embergency.marqlott.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/embergency-dark.webp"><img src="media/projects/embergency-light.webp" alt="An escape route drawn on a map around a wildfire" width="100%"/></picture></a><br/>
 <b><a href="https://embergency.marqlott.dev/">Embergency</a></b> · <a href="https://github.com/Marqlo-C/embergency-wildfire-response-app">code</a><br/>
 Wildfire warnings for any US address, with a way out that avoids the fire and closed roads. Started at HackDavis.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Marqlo-C/ms-pacman-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/mspacman-dark.webp"><img src="media/projects/mspacman-light.webp" alt="The agent playing Ms. Pac-Man" width="100%"/></picture></a><br/>
 <b><a href="https://github.com/Marqlo-C/ms-pacman-agent">Ms. Pac-Man</a></b><br/>
 An agent that learned to play from nothing but the pixels on the screen.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://toesdown.marqlott.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/toesdown-dark.webp"><img src="media/projects/toesdown-light.webp" alt="The countdown before a round of Toes Down" width="100%"/></picture></a><br/>
 <b><a href="https://toesdown.marqlott.dev/">Toes Down</a></b> · <a href="https://github.com/Marqlo-C/toes-down-game">code</a><br/>
 Hold your phone to your forehead and guess the word. A party game I made with a team from the Google Developer Student Club.
 </td>
+<td width="50%" valign="top">
+<a href="https://nbody.marqlott.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="media/projects/nbody-dark.webp"><img src="media/projects/nbody-light.webp" alt="Two simulated galaxies merging" width="100%"/></picture></a><br/>
+<b><a href="https://nbody.marqlott.dev">N-Body Lab</a></b> · <a href="https://github.com/Marqlo-C/nbody-lab">code</a><br/>
+A gravity simulator in the browser, with solar systems and galaxy collisions.
+</td>
 </tr>
 </table>
-
-<details>
-<summary><strong>A few more</strong></summary>
 
 - **[Grocer's Gauntlet](https://generss.itch.io/grocers-gauntlet)** ([code](https://github.com/Marqlo-C/grocers-gauntlet-rougelite-game)): a grocery store roguelite with haggling and random aisles. I built the inventory menu.
 - **[Evolving Cooperation](https://cooperation.marqlott.dev)** ([code](https://github.com/Marqlo-C/evolving-cooperation-model)): 2,000 agents play the prisoner's dilemma with their neighbors, and the strategies that work spread.
 - **[Mate Choice Model](https://github.com/Marqlo-C/mate-choice-model)**: a simulation of why couples tend to match in attractiveness.
 - **[Secret Message Encoder](https://github.com/Marqlo-C/secret-message-encoder)**: hides a message in the gaps between network packets.
-- **[N-Body Lab](https://nbody.marqlott.dev)** ([code](https://github.com/Marqlo-C/nbody-lab)): a gravity simulator in the browser, with solar systems and galaxy collisions.
 
 </details>
 
