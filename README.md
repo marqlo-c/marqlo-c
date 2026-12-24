@@ -156,5 +156,5 @@ Sometimes I still feel like that guy who can just log in to Facebook and YouTube
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencode/white"><img src="https://cdn.simpleicons.org/opencode/black" alt="OpenCode" title="OpenCode" width="26" height="26"/></picture>
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg/icons/antigravity-color.svg" alt="Antigravity" title="Antigravity" width="26" height="26"/>
 </td></tr>
-<tr><td><b>Currently learning</b></td><td>Cloud infrastructure (Kubernetes, Terraform), observability (OpenTelemetry), LLM evals, safe agent interfaces</td></tr>
+<tr><td><b>Currently learning</b></td><td>Cloud infrastructure (<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="20" height="20" align="absmiddle"/>, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="20" height="20" align="absmiddle"/>), observability (<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" title="OpenTelemetry" width="20" height="20" align="absmiddle"/>), LLM evals, safe agent interfaces</td></tr>
 </table>
